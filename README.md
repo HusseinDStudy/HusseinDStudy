@@ -1,283 +1,105 @@
-![GitHub Snake Dark](https://raw.githubusercontent.com/HusseinDStudy/HusseinDStudy/output/github-contribution-grid-snake.svg)
-
-[//]: # (![GitHub Snake Dark]&#40;https://raw.githubusercontent.com/HusseinDStudy/HusseinDStudy/output/github-contribution-grid-snake-dark.svg&#41;)
-
-[//]: # (![GitHub Snake Light]&#40;https://raw.githubusercontent.com/HusseinDStudy/HusseinDStudy/output/github-contribution-grid-snake.gif&#41;)
-
-- _from [Platane/snk](https://github.com/Platane/snk)_
-
-# Languages and Tools:
-
-<h1 align="center">Hi 👋, I'm Hussein </h1>
-<h3 align="center">A passionate Web Developer and Student on 🇫🇷</h3>
+<h1 align="center">Hi 👋, I'm Hussein</h1>
+<h3 align="center">Web developer and student in France 🇫🇷</h3>
 
 <p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=husseindstudy" alt="husseindstudy" />
-  </a>
-</p>
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=husseindstudy&label=Profile%20views&color=0e75b6&style=flat" alt="husseindstudy" />
-  <a href="https://twitter.com/husseindstudy" target="blank">
-    <img src="https://img.shields.io/twitter/follow/husseindstudy?logo=twitter&style=for-the-badge" alt="husseindstudy" />
-  </a>
-  <a href="https://youtube.com/@husseindstudy678" target="blank">
-    <img src="https://img.shields.io/youtube/channel/subscribers/UCfjrY5VplNi28qwJ21CrN-Q?logo=youtube&style=social" alt="husseindstudy" />
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=husseindstudy&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
 
-- 👀 I’m interested and passionate about learning new ways to use Python and New languages in the world of Tech and I love finding new ways to be more efficient as a Programmer.
+I build web apps with **Laravel, Flask and TypeScript**, and I self-host services with **Docker and Traefik**.
 
-- 🌱 I’m currently learning **Flask, Django and React**
+- 🔭 Currently improving my self-hosted service stack and building features for [FreeTube](https://github.com/FreeTubeApp/FreeTube)
+- 🌱 Learning **Flask, Django and React**
+- 🤝 Looking for: open-source projects to contribute to
+- 🌐 Portfolio and blog: [husseindajani.com](https://www.husseindajani.com) · [blog](https://www.husseindajani.com/blog)
 
-- 🔭 I’m currently working on **Flask, Django, React, C#**
+## Featured projects
 
-- 👨‍💻 All of my projects are available at [www.husseindajani.com](https://www.husseindajani.com) Which will be rebuilt in the near future
+| Project | What it does | Stack |
+|---|---|---|
+| [stellarcat-services](https://github.com/HusseinDStudy/stellarcat-services) | WordPress, Pydio Cells, OnlyOffice and Wiki.js behind a Traefik reverse proxy | Docker, Traefik |
+| [newpipe-to-freetube-history-sync](https://github.com/HusseinDStudy/newpipe-to-freetube-history-sync) | Moves your NewPipe watch history into FreeTube | Python, SQLite |
+| [Projet 48 Heure](https://github.com/cGabi69/Projet-48-Heure) | Campus events app built in 48 hours with my team | Laravel, Livewire |
+| [Memory-Game](https://github.com/HusseinDStudy/Memory-Game) · [play it](https://husseindstudy.github.io/Memory-Game/) | Dragon memory game | HTML, CSS, JavaScript |
 
-- 📝 I write articles on [www.husseindajani.com/blog](https://www.husseindajani.com/blog)
+## Connect with me
 
-- 💞️ I’m looking to collaborate on Nothing yet only want to learn
+<p>
+  <a href="https://www.husseindajani.com"><img src="https://img.shields.io/badge/Website-husseindajani.com-0e75b6?style=for-the-badge" alt="Website" /></a>
+  <a href="https://linkedin.com/in/husseindstudy"><img src="https://img.shields.io/badge/LinkedIn-husseindstudy-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://fosstodon.org/@HusseinDStudy"><img src="https://img.shields.io/badge/Mastodon-@HusseinDStudy-6364FF?style=for-the-badge&logo=mastodon&logoColor=white" alt="Mastodon" /></a>
+  <a href="https://peertube.iriseden.eu/c/husseindstudy/videos"><img src="https://img.shields.io/badge/PeerTube-husseindstudy-F1680D?style=for-the-badge&logo=peertube&logoColor=white" alt="PeerTube" /></a>
+  <a href="https://gitlab.com/HusseinDStudy"><img src="https://img.shields.io/badge/GitLab-HusseinDStudy-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab" /></a>
+  <a href="https://stackoverflow.com/users/15544019/husseindstudy"><img src="https://img.shields.io/badge/Stack%20Overflow-husseindstudy-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow" /></a>
+</p>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
+## Tech stack
 
-<table style="width:100%">
-  <tr>
-    <th>My Code & Projects</th>
-    <th>My Content</th>
-    <th>My Profile</th>
-    <th>Quotas I Like and Agree With + Nature</th>
-    <th>Contact Me</th>
-    <th>Also<br>
-    {To look for moments, social events and individuals news that are worth it.}<br>
-    {To speak of subjects and problems that I stand For Or Against.}</th>
-  </tr>
-  <tr>
-    <td><p>
-      <a href="https://stackoverflow.com/users/15544019/husseindstudy" target="blank">
-        <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="husseindstudy" height="30" width="40" />
-      </a>
-      <a href="https://github.com/HusseinDStudy" target="blank">
-        <img align="center" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="husseindstudy" height="30" width="40" />
-      </a>
-      <a href="https://gitlab.com/HusseinDStudy" target="blank">
-        <img align="center" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/gitlab/gitlab-original.svg" alt="husseindstudy" height="30" width="40" />
-      </a>
-    </p></td>
-    <td><p>
-      <a href="https://youtube.com/@husseindstudy678?feature=shared" target="blank">
-        <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="husseindstudy" height="30" width="40" />
-      </a>
-      <a href="https://odysee.com/@husseindstudy" target="blank">
-        <img align="center" src="https://upload.wikimedia.org/wikipedia/fr/3/3a/Odysee_logo.png" alt="husseindstudy" height="30" width="50" />
-      </a>
-      <a href="https://www.tiktok.com/@husseindstudy" target="blank">
-        <img align="center" src="https://upload.wikimedia.org/wikipedia/en/a/a9/TikTok_logo.svg" alt="husseindstudy" height="40" width="60" />
-      </a>
-      <a href="https://peertube.iriseden.eu/c/husseindstudy/videos" target="blank">
-        <img align="center" src="https://upload.wikimedia.org/wikipedia/commons/3/36/Logo_PeerTube_long_accented.svg" alt="husseindstudy" height="40" width="60" />
-      </a>
-    </p></td>
-    <td><p>
-      <a href="https://linkedin.com/in/husseindstudy" target="blank">
-        <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="husseindstudy" height="30" width="40" />
-      </a>
-    </p></td>
-    <td><p>
-      <a href="https://www.pinterest.fr/husseinDStudy" target="blank">
-        <img align="center" src="https://upload.wikimedia.org/wikipedia/commons/3/35/Pinterest_Logo.svg" alt="husseindstudy" height="40" width="60" />
-      </a>
-      <a href="https://pixelfed.social/HusseinDStudy" target="blank">
-        <img align="center" src="./images/pixelfed-icon-color.svg" alt="husseindstudy" height="30" width="40" />
-      </a>
-    </p></td>
-    <td><p>
-      <a href="https://www.reddit.com/user/HusseinDStudy" target="blank">
-        <img align="center" src="https://www.redditinc.com/assets/images/site/logo.svg" alt="husseindstudy" height="40" width="60" />
-      </a>
-      <a href="https://fosstodon.org/web/@HusseinDStudy" target="blank">
-        <img align="center" src="https://upload.wikimedia.org/wikipedia/commons/4/48/Mastodon_Logotype_%28Simple%29.svg" alt="husseindstudy" height="30" width="40" />
-      </a>
-      <a href="https://diaspora.psyco.fr/people/68f631c08aa7013ad92b001e67d879df" target="blank">
-        <img align="center" src="https://upload.wikimedia.org/wikipedia/commons/9/9e/Diaspora_social_network_project_official_logo%2C_helvetica_font.png" alt="husseindstudy" height="40" width="60" />
-      </a>
-    </p></td>
-    <td><p>
-      <a href="https://twitter.com/husseindstudy" target="blank">
-        <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="husseindstudy" height="30" width="40" />
-      </a>
-      <a href="https://fb.com/100078805149199" target="blank">
-        <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="husseindstudy" height="30" width="40" />
-      </a>
-      <!--<a href="#" target="blank">
-        <img align="center" src="https://upload.wikimedia.org/wikipedia/commons/b/b9/Slack_Technologies_Logo.svg" alt="husseindstudy" height="40" width="60" />
-      </a>
-      <a href="#" target="blank">
-        <img align="center" src="https://upload.wikimedia.org/wikipedia/en/c/c4/Snapchat_logo.svg" alt="husseindstudy" height="30" width="40" />
-      </a>-->
-    </p></td>
-  </tr>
+| | |
+|---|---|
+| **Languages** | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" title="C#" width="36" height="36" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" title="Java" width="36" height="36" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="36" height="36" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" width="36" height="36" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" title="PHP" width="36" height="36" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" title="Python" width="36" height="36" /> |
+| **Frontend** | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" title="React" width="36" height="36" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angular/angular-original.svg" alt="Angular" title="Angular" width="36" height="36" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" title="Bootstrap" width="36" height="36" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" title="HTML5" width="36" height="36" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" title="CSS3" width="36" height="36" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/qt/qt-original.svg" alt="Qt" title="Qt" width="36" height="36" /> |
+| **Backend** | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-original.svg" alt="Laravel" title="Laravel" width="36" height="36" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original.svg" alt="Flask" title="Flask" width="36" height="36" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/django/django-plain.svg" alt="Django" title="Django" width="36" height="36" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js" width="36" height="36" /> |
+| **Mobile** | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg" alt="Android" title="Android" width="36" height="36" /> |
+| **Databases** | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL" width="36" height="36" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="Oracle" title="Oracle" width="36" height="36" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" alt="SQLite" title="SQLite" width="36" height="36" /> |
+| **DevOps & tools** | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="36" height="36" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/traefikproxy/traefikproxy-original.svg" alt="Traefik" title="Traefik" width="36" height="36" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jenkins/jenkins-original.svg" alt="Jenkins" title="Jenkins" width="36" height="36" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg" alt="Bash" title="Bash" width="36" height="36" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" title="Git" width="36" height="36" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" title="Linux" width="36" height="36" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg" alt="Postman" title="Postman" width="36" height="36" /> |
 
-</table>
+## GitHub activity
 
-<h3 align="left">Languages and Tools:</h3>
-<table style="width:100%">
-  <tr>
-    <th>Programming Languages</th>
-    <th>Frontend Development</th>
-    <th>Backend Development</th>
-    <th>Mobile App Development</th>
-    <th>Database</th>
-    <th>Devops</th>
-    <th>Framework</th>
-    <th>Software</th>
-    <th>Other</th>
-  </tr>
-  <tr align="center">
-    <td><p>
-      <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/>
-      </a>
-      <a href="https://www.java.com" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/>
-      </a>
-      <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-      </a>
-      <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/>
-      </a>
-      <a href="https://www.php.net" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/>
-      </a>
-      <a href="https://www.python.org" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-      </a>
-    </p></td>
-    <td ><p>
-      <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/>
-      </a>
-      <a href="https://angular.io" target="_blank" rel="noreferrer">
-        <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/>
-      </a>
-      <a href="https://getbootstrap.com" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/>
-      </a>
-      <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/>
-      </a>
-      <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/>
-      </a>
-      <a href="https://www.qt.io/" target="_blank" rel="noreferrer">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Qt_logo_2016.svg" alt="qt" width="40" height="40"/>
-      </a>
-    </p></td>
-    <td><p>
-      <a href="https://nodejs.org" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/>
-      </a>
-    </p></td>
-    <td><p>
-      <a href="https://developer.android.com" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/>
-      </a>
-    </p></td>
-    <td><p>
-      <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
-      </a>
-      <a href="https://www.oracle.com/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/>
-      </a>
-      <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer">
-        <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/>
-      </a>
-    </p></td>
-    <td><p>
-      <a href="https://www.docker.com/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/>
-      </a>
-      <a href="https://www.jenkins.io" target="_blank" rel="noreferrer">
-        <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/>
-      </a>
-      <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer">
-        <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/>
-      </a>
-    </p></td>
-    <td ><p>
-      <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/django/django-plain.svg" alt="django" width="40" height="40"/>
-      </a>
-      <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer">
-        <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/>
-      </a>
-      <a href="https://laravel.com/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-plain-wordmark.svg" alt="laravel" width="40" height="40"/>
-      </a>
-    </p></td>
-    <td><p>
-      <a href="https://postman.com" target="_blank" rel="noreferrer">
-        <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/>
-      </a>
-    </p></td>
-    <td ><p>
-      <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-        <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/>
-      </a>
-      <a href="https://www.linux.org/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/>
-      </a>
-    </p></td>
-  </tr>
-</table>
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=husseindstudy&show_icons=true&layout=compact" alt="husseindstudy" /></p>
-<p><img align="center" src="https://github-readme-stats.vercel.app/api?username=husseindstudy&show_icons=true" alt="husseindstudy" /></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HusseinDStudy/HusseinDStudy/output/github-contribution-grid-snake-dark.svg" />
+  <img alt="A snake eating my contribution graph" src="https://raw.githubusercontent.com/HusseinDStudy/HusseinDStudy/output/github-contribution-grid-snake.svg" />
+</picture>
 
-[//]: # (<p><img align="center" src="https://github-readme-stats.vercel.app/api/wakatime?username=husseindstudy" alt="husseindstudy" /></p>)
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=husseindstudy&" alt="husseindstudy" /></p>
+<sub>Snake generated daily by <a href="https://github.com/Platane/snk">Platane/snk</a>.</sub>
 
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=husseindstudy&show_icons=true" alt="GitHub stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=husseindstudy&layout=compact" alt="Top languages" height="165" />
+</p>
+<p>
+  <img src="https://streak-stats.demolab.com?user=husseindstudy" alt="GitHub streak" />
+</p>
+<p>
+  <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=husseindstudy" alt="GitHub trophies" /></a>
+</p>
 
 <details>
-  <summary><h1 id="what-i-use">WHAT I USE</h1></summary>
-    <h2 id="i-am--an-advocate-for-the-fediverse😄">I am  an advocate for the <a href="https://fediverse.party/">Fediverse</a>😄</h2>
-    <h2 id="thus-i-also">Thus I also:</h2>
-    <ul>
-      <li>Publish my videos in a <a href="https://joinpeertube.org/instances#instances-list">PeerTube Instance</a> called <a href="https://peertube.iriseden.eu/">Iriseden</a>:</li>
-      <li>Publish photos of nature in <a href="https://pixelfed.org/">Pixelfed</a> and more specifically the default Instant called <a href="https://pixelfed.social/">Pixelfed Social</a></li>
-      <li>Can be Contacted in:
-        <ul>
-          <li><a href="https://friendi.ca/">Friendi.Ca Server</a> <a href="https://libranet.de/">libranet</a></li>
-          <li><a href="https://joinmastodon.org/">Mastodon Instance</a> <a href="https://fosstodon.org/">Fosstodon</a></li>
-          <li><a href="https://diasporafoundation.org/">Diasporafoundation Instance</a> <a href="https://diaspora.psyco.fr/">Diaspora Psyco Fr</a></li>
-        </ul>
-      </li>
-    </ul>
-    <h2 id="tools-i-like-and-use-regularly">Tools I Like and Use regularly</h2>
-    <ul>
-      <li>For Apps Installation I use <a href="https://flathub.org/home">Flathub</a> and avoid using Snapcraft since it creates a temporary device each time you launch an app</li>
-      <li>I love app images in Linux[one file one app] as much as flatpak apps hub</li>
-      <li>I love Rss  Feeds: And prefer to use <a href="https://hyliu.me/fluent-reader/">Fluent_Reader</a> for my feeds 😄</li>
-      <li>For python packages I use <a href="https://pypi.org/">Pip</a> mostly and sometime other tools if Needed</li>
-      <li>I also love <a href="https://securedrop.org/">The SecureDrop Project</a> in <a href="https://www.qubes-os.org">Qubes Os</a></li>
-      <li>I use <a href="https://nextcloud.com">Nextcloud</a> Servers for clouding</li>
-      <li></li>
-    </ul>
-    <h2 id="interesting-projects-that-i-dont-use-but-may-if-they-evolve-more--">Interesting Projects that I don&#39;t use but may if they evolve more ; )</h2>
-    <ul>
-      <li><a href="https://pleroma.social/">Pleroma.Social</a> an interesting decentralised social media that I do Not Yet Use Because there are no Instances that Interest me but the Project is Interesting</li>
-      <li>I also recommend using <a href="https://join.misskey.page/en-US/">misskey</a> if you want to learn Japanese</li>
-      <li>I also recommend using <a href="https://funkwhale.audio/">funkwhale</a> if you are a music publisher however not alone since it&#39;s not yet good enough</li>
-      <li>You can also look into <a href="https://hubzilla.org/">hubzilla</a> an interesting project</li>
-      <li></li>
-    </ul>
+  <summary><h2>What I use</h2></summary>
+
+  <h3>I am an advocate for the <a href="https://fediverse.party/">Fediverse</a> 😄</h3>
+  <ul>
+    <li>I publish my videos on <a href="https://peertube.iriseden.eu/">Iriseden</a>, a <a href="https://joinpeertube.org/instances#instances-list">PeerTube instance</a></li>
+    <li>I publish nature photos on <a href="https://pixelfed.social/HusseinDStudy">Pixelfed Social</a>, the default <a href="https://pixelfed.org/">Pixelfed</a> instance</li>
+    <li>You can contact me on <a href="https://fosstodon.org/@HusseinDStudy">Fosstodon</a> (<a href="https://joinmastodon.org/">Mastodon</a>) and <a href="https://diaspora.psyco.fr/people/68f631c08aa7013ad92b001e67d879df">Diaspora Psyco Fr</a> (<a href="https://diasporafoundation.org/">diaspora*</a>)</li>
+  </ul>
+
+  <h3>Tools I like and use regularly</h3>
+  <ul>
+    <li>For apps I use <a href="https://flathub.org/">Flathub</a> and avoid Snapcraft, since it creates a temporary device each time you launch an app</li>
+    <li>I love AppImages on Linux (one file, one app) as much as Flatpak</li>
+    <li>I love RSS feeds and read them with <a href="https://hyliu.me/fluent-reader/">Fluent Reader</a> 😄</li>
+    <li>For Python packages I mostly use <a href="https://pypi.org/">pip</a></li>
+    <li>I also love <a href="https://securedrop.org/">the SecureDrop project</a> on <a href="https://www.qubes-os.org">Qubes OS</a></li>
+    <li>I use <a href="https://nextcloud.com">Nextcloud</a> servers for my cloud</li>
+  </ul>
+
+  <h3>Projects I don't use yet but may if they evolve 😉</h3>
+  <ul>
+    <li><a href="https://pleroma.social/">Pleroma</a>, an interesting decentralised social network; I haven't found an instance that suits me yet</li>
+    <li><a href="https://join.misskey.page/en-US/">Misskey</a>, which I recommend if you want to learn Japanese</li>
+    <li><a href="https://funkwhale.audio/">Funkwhale</a> for music publishers, though it isn't quite good enough to use alone yet</li>
+    <li><a href="https://hubzilla.org/">Hubzilla</a>, another interesting project</li>
+  </ul>
+
+  <h3>Find me elsewhere</h3>
+  <p>
+    <a href="https://youtube.com/@husseindstudy678">YouTube</a> ·
+    <a href="https://odysee.com/@husseindstudy">Odysee</a> ·
+    <a href="https://www.tiktok.com/@husseindstudy">TikTok</a> ·
+    <a href="https://www.pinterest.fr/husseinDStudy">Pinterest</a> ·
+    <a href="https://pixelfed.social/HusseinDStudy">Pixelfed</a> ·
+    <a href="https://www.reddit.com/user/HusseinDStudy">Reddit</a> ·
+    <a href="https://twitter.com/husseindstudy">Twitter / X</a> ·
+    <a href="https://fb.com/100078805149199">Facebook</a>
+  </p>
 </details>
-<!--<details>
-    <summary><h1 id="github-projects-deployments">GitHub Projects deployments:</h1></summary>
-    <ul>
-      <li><a href=""></a></li>
-      <li><a href=""></a></li>
-      <li><a href=""></a></li>
-    </ul>
-</details>-->
