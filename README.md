@@ -10,13 +10,12 @@ I build web apps with **Laravel, Flask and TypeScript**, and I self-host service
 - 🔭 Currently improving my self-hosted service stack and building features for [FreeTube](https://github.com/FreeTubeApp/FreeTube)
 - 🌱 Learning **Flask, Django and React**
 - 🤝 Looking for: open-source projects to contribute to
-- 🌐 Portfolio and blog: [husseindajani.com](https://www.husseindajani.com) · [blog](https://www.husseindajani.com/blog)
 
 ## Featured projects
 
 | Project | What it does | Stack |
 |---|---|---|
-| [stellarcat-services](https://github.com/HusseinDStudy/stellarcat-services) | WordPress, Pydio Cells, OnlyOffice and Wiki.js behind a Traefik reverse proxy | Docker, Traefik |
+| stellarcat-services (private) | WordPress, Pydio Cells, OnlyOffice and Wiki.js behind a Traefik reverse proxy | Docker, Traefik |
 | [newpipe-to-freetube-history-sync](https://github.com/HusseinDStudy/newpipe-to-freetube-history-sync) | Moves your NewPipe watch history into FreeTube | Python, SQLite |
 | [Projet 48 Heure](https://github.com/cGabi69/Projet-48-Heure) | Campus events app built in 48 hours with my team | Laravel, Livewire |
 | [Memory-Game](https://github.com/HusseinDStudy/Memory-Game) · [play it](https://husseindstudy.github.io/Memory-Game/) | Dragon memory game | HTML, CSS, JavaScript |
@@ -24,7 +23,6 @@ I build web apps with **Laravel, Flask and TypeScript**, and I self-host service
 ## Connect with me
 
 <p>
-  <a href="https://www.husseindajani.com"><img src="https://img.shields.io/badge/Website-husseindajani.com-0e75b6?style=for-the-badge" alt="Website" /></a>
   <a href="https://linkedin.com/in/husseindstudy"><img src="https://img.shields.io/badge/LinkedIn-husseindstudy-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="https://fosstodon.org/@HusseinDStudy"><img src="https://img.shields.io/badge/Mastodon-@HusseinDStudy-6364FF?style=for-the-badge&logo=mastodon&logoColor=white" alt="Mastodon" /></a>
   <a href="https://peertube.iriseden.eu/c/husseindstudy/videos"><img src="https://img.shields.io/badge/PeerTube-husseindstudy-F1680D?style=for-the-badge&logo=peertube&logoColor=white" alt="PeerTube" /></a>
